@@ -48,7 +48,7 @@ sudo bash cml_image_creator.sh
 
 2. Select which image to create or test the CML API connection
 
-<img width="986" height="751" alt="cwic_menu" src="https://github.com/user-attachments/assets/8bc6a4c3-a276-458c-a363-bcdf3d1bce1a" />
+<img width="986" height="751" alt="cwic_menu" src="docs/images/cwic-menu.jpg" />
 
 
 3. After selecting the option you must enter the username and password for the CML API connection
@@ -88,9 +88,9 @@ Formatting '/var/tmp/WIN25_IMG.qcow2', fmt=qcow2 cluster_size=65536 extended_l2=
 #######################################################
 ```
 
-<img width="1072" height="845" alt="cml_vnc" src="https://github.com/user-attachments/assets/46e326d2-5d7b-4d67-9803-760caeb68b79" />
+<img width="1072" height="845" alt="cml_vnc" src="docs/images/cml-vnc.jpg" />
 
-<img width="1066" height="893" alt="cml_vnc_sysprep" src="https://github.com/user-attachments/assets/03a3e5bb-d8c9-4450-8e8f-19bf2c123508" />
+<img width="1066" height="893" alt="cml_vnc_sysprep" src="docs/images/cml-vnc-sysprep.jpg" />
 
 5. When the image is complete you see will Image Creation Finished
 
@@ -102,7 +102,7 @@ sysadmin@cml-controller:~/cml-windows-image-creator$
 ```
 6. Confirm the node and image definitions are created and ready for use
 
-<img width="2136" height="968" alt="cml_nd" src="https://github.com/user-attachments/assets/fb7f2867-14b7-49b7-b03b-4c8438924075" />
+<img width="2136" height="968" alt="cml_nd" src="docs/images/cml-node-definition.jpg" />
 
 7. Login
 
@@ -119,7 +119,7 @@ Password: lab123
 
 8. Each node will have a unique SID
 
-<img width="2152" height="1230" alt="cml_sid" src="https://github.com/user-attachments/assets/8d177d37-0668-4190-bcee-e99e6da109cb" />
+<img width="2152" height="1230" alt="cml_sid" src="docs/images/cml-sid.jpg" />
 
 
 ## Acknowledgments
